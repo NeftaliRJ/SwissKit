@@ -16,6 +16,7 @@ Optimize, annotate, redact, convert and export, all in one small app that never 
 </p>
 
 <p>
+  <a href="https://portfolio.neftalirj.com/projects/swisskit"><b>Project page and demo</b></a> ·
   <a href="#features">Features</a> ·
   <a href="#install">Install</a> ·
   <a href="#keyboard-shortcuts">Shortcuts</a> ·
@@ -164,6 +165,14 @@ New groups (video, audio…) go in `ToolCategory` and show up as a new sidebar t
 ### Translations
 
 UI strings are written in English in the source code, and English is the development language. To add a language, create `Localization/<code>.lproj/Localizable.strings` using `es.lproj` as a template and add the code to `CFBundleLocalizations` in `scripts/build-app.sh`.
+
+## Project page and related apps
+
+See the [SwissKit project page](https://portfolio.neftalirj.com/projects/swisskit) for a video demo and an overview. Other open source Mac apps by the same author:
+
+- [Nido](https://github.com/NeftaliRJ/Nido): run Windows 11 ARM64 in a native Mac window
+- [Action123](https://github.com/NeftaliRJ/action123): screen recorder with automatic zooms and an MCP server
+- [PaceBar](https://github.com/NeftaliRJ/PaceBar): AI coding usage in the Mac menu bar
 
 ## Contributing
 
